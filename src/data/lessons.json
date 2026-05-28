@@ -7,12 +7,12 @@
     "stepCount": 6,
     "thumbnailUrl": "/thumbs/cat.svg",
     "steps": [
-      { "stepNumber": 1, "imageUrl": "/steps/cat/step-01.svg", "tip": "Start with a large oval for the head." },
-      { "stepNumber": 2, "imageUrl": "/steps/cat/step-02.svg", "tip": "Add two triangle ears at the top." },
-      { "stepNumber": 3, "imageUrl": "/steps/cat/step-03.svg", "tip": "Draw two circles for the eyes and a small triangle nose." },
-      { "stepNumber": 4, "imageUrl": "/steps/cat/step-04.svg", "tip": "Add whiskers — three lines each side from the nose." },
-      { "stepNumber": 5, "imageUrl": "/steps/cat/step-05.svg", "tip": "Draw an oval body below the head." },
-      { "stepNumber": 6, "imageUrl": "/steps/cat/step-06.svg", "tip": "Add a curved tail and four small legs. Done!" }
+      { "stepNumber": 1, "imageUrl": "/steps/cat/step-01.svg", "focus": "Head shape", "tip": "Start with a large oval for the head." },
+      { "stepNumber": 2, "imageUrl": "/steps/cat/step-02.svg", "focus": "Ears", "tip": "Add two triangle ears at the top." },
+      { "stepNumber": 3, "imageUrl": "/steps/cat/step-03.svg", "focus": "Eyes & nose", "tip": "Draw two circles for the eyes and a small triangle nose." },
+      { "stepNumber": 4, "imageUrl": "/steps/cat/step-04.svg", "focus": "Whiskers", "tip": "Add whiskers — three lines each side from the nose." },
+      { "stepNumber": 5, "imageUrl": "/steps/cat/step-05.svg", "focus": "Body", "tip": "Draw an oval body below the head." },
+      { "stepNumber": 6, "imageUrl": "/steps/cat/step-06.svg", "focus": "Tail & legs", "tip": "Add a curved tail and four small legs. Done!" }
     ]
   },
   {
@@ -23,11 +23,11 @@
     "stepCount": 5,
     "thumbnailUrl": "/thumbs/rocket.svg",
     "steps": [
-      { "stepNumber": 1, "imageUrl": "/steps/rocket/step-01.svg", "tip": "Draw a tall rectangle for the body." },
-      { "stepNumber": 2, "imageUrl": "/steps/rocket/step-02.svg", "tip": "Add a triangle on top for the nose cone." },
-      { "stepNumber": 3, "imageUrl": "/steps/rocket/step-03.svg", "tip": "Draw a circle window in the middle of the body." },
-      { "stepNumber": 4, "imageUrl": "/steps/rocket/step-04.svg", "tip": "Add two fin triangles at the base, one each side." },
-      { "stepNumber": 5, "imageUrl": "/steps/rocket/step-05.svg", "tip": "Draw flame shapes coming out of the bottom. Blast off!" }
+      { "stepNumber": 1, "imageUrl": "/steps/rocket/step-01.svg", "focus": "Body", "tip": "Draw a tall rectangle for the body." },
+      { "stepNumber": 2, "imageUrl": "/steps/rocket/step-02.svg", "focus": "Nose cone", "tip": "Add a triangle on top for the nose cone." },
+      { "stepNumber": 3, "imageUrl": "/steps/rocket/step-03.svg", "focus": "Window", "tip": "Draw a circle window in the middle of the body." },
+      { "stepNumber": 4, "imageUrl": "/steps/rocket/step-04.svg", "focus": "Fins", "tip": "Add two fin triangles at the base, one each side." },
+      { "stepNumber": 5, "imageUrl": "/steps/rocket/step-05.svg", "focus": "Flames", "tip": "Draw flame shapes coming out of the bottom. Blast off!" }
     ]
   },
   {
@@ -38,11 +38,11 @@
     "stepCount": 5,
     "thumbnailUrl": "/thumbs/tree.svg",
     "steps": [
-      { "stepNumber": 1, "imageUrl": "/steps/tree/step-01.svg", "tip": "Draw a straight vertical rectangle for the trunk." },
-      { "stepNumber": 2, "imageUrl": "/steps/tree/step-02.svg", "tip": "Add a large rough circle on top for the canopy." },
-      { "stepNumber": 3, "imageUrl": "/steps/tree/step-03.svg", "tip": "Add two branches poking out from the trunk." },
-      { "stepNumber": 4, "imageUrl": "/steps/tree/step-04.svg", "tip": "Add texture to the canopy with bumpy cloud-like edges." },
-      { "stepNumber": 5, "imageUrl": "/steps/tree/step-05.svg", "tip": "Add a ground line and some grass tufts at the base." }
+      { "stepNumber": 1, "imageUrl": "/steps/tree/step-01.svg", "focus": "Trunk", "tip": "Draw a straight vertical rectangle for the trunk." },
+      { "stepNumber": 2, "imageUrl": "/steps/tree/step-02.svg", "focus": "Canopy", "tip": "Add a large rough circle on top for the canopy." },
+      { "stepNumber": 3, "imageUrl": "/steps/tree/step-03.svg", "focus": "Branches", "tip": "Add two branches poking out from the trunk." },
+      { "stepNumber": 4, "imageUrl": "/steps/tree/step-04.svg", "focus": "Texture", "tip": "Add texture to the canopy with bumpy cloud-like edges." },
+      { "stepNumber": 5, "imageUrl": "/steps/tree/step-05.svg", "focus": "Ground", "tip": "Add a ground line and some grass tufts at the base." }
     ]
   },
   {
@@ -53,12 +53,12 @@
     "stepCount": 6,
     "thumbnailUrl": "/thumbs/house.svg",
     "steps": [
-      { "stepNumber": 1, "imageUrl": "/steps/house/step-01.svg", "tip": "Draw a large square for the main walls." },
-      { "stepNumber": 2, "imageUrl": "/steps/house/step-02.svg", "tip": "Add a triangle roof on top of the square." },
-      { "stepNumber": 3, "imageUrl": "/steps/house/step-03.svg", "tip": "Draw a small rectangle door in the centre base." },
-      { "stepNumber": 4, "imageUrl": "/steps/house/step-04.svg", "tip": "Add two square windows, one on each side of the door." },
-      { "stepNumber": 5, "imageUrl": "/steps/house/step-05.svg", "tip": "Add a chimney rectangle on the roof." },
-      { "stepNumber": 6, "imageUrl": "/steps/house/step-06.svg", "tip": "Add a path leading from the door and a ground line." }
+      { "stepNumber": 1, "imageUrl": "/steps/house/step-01.svg", "focus": "Walls", "tip": "Draw a large square for the main walls." },
+      { "stepNumber": 2, "imageUrl": "/steps/house/step-02.svg", "focus": "Roof", "tip": "Add a triangle roof on top of the square." },
+      { "stepNumber": 3, "imageUrl": "/steps/house/step-03.svg", "focus": "Door", "tip": "Draw a small rectangle door in the centre base." },
+      { "stepNumber": 4, "imageUrl": "/steps/house/step-04.svg", "focus": "Windows", "tip": "Add two square windows, one on each side of the door." },
+      { "stepNumber": 5, "imageUrl": "/steps/house/step-05.svg", "focus": "Chimney", "tip": "Add a chimney rectangle on the roof." },
+      { "stepNumber": 6, "imageUrl": "/steps/house/step-06.svg", "focus": "Path", "tip": "Add a path leading from the door and a ground line." }
     ]
   },
   {
@@ -69,13 +69,13 @@
     "stepCount": 7,
     "thumbnailUrl": "/thumbs/robot.svg",
     "steps": [
-      { "stepNumber": 1, "imageUrl": "/steps/robot/step-01.svg", "tip": "Draw a large square for the robot head." },
-      { "stepNumber": 2, "imageUrl": "/steps/robot/step-02.svg", "tip": "Add a small rectangle on top as an antenna base, with a circle on top." },
-      { "stepNumber": 3, "imageUrl": "/steps/robot/step-03.svg", "tip": "Draw two large square eyes with smaller squares inside." },
-      { "stepNumber": 4, "imageUrl": "/steps/robot/step-04.svg", "tip": "Add a wide rectangle mouth with small squares inside for teeth." },
-      { "stepNumber": 5, "imageUrl": "/steps/robot/step-05.svg", "tip": "Add a small circle on each cheek — the blush sensors." },
-      { "stepNumber": 6, "imageUrl": "/steps/robot/step-06.svg", "tip": "Add ear rectangles on both sides of the head with small circles." },
-      { "stepNumber": 7, "imageUrl": "/steps/robot/step-07.svg", "tip": "Add detail lines and bolts at each corner. Your robot is alive!" }
+      { "stepNumber": 1, "imageUrl": "/steps/robot/step-01.svg", "focus": "Head", "tip": "Draw a large square for the robot head." },
+      { "stepNumber": 2, "imageUrl": "/steps/robot/step-02.svg", "focus": "Antenna", "tip": "Add a small rectangle on top as an antenna base, with a circle on top." },
+      { "stepNumber": 3, "imageUrl": "/steps/robot/step-03.svg", "focus": "Eyes", "tip": "Draw two large square eyes with smaller squares inside." },
+      { "stepNumber": 4, "imageUrl": "/steps/robot/step-04.svg", "focus": "Mouth", "tip": "Add a wide rectangle mouth with small squares inside for teeth." },
+      { "stepNumber": 5, "imageUrl": "/steps/robot/step-05.svg", "focus": "Cheeks", "tip": "Add a small circle on each cheek — the blush sensors." },
+      { "stepNumber": 6, "imageUrl": "/steps/robot/step-06.svg", "focus": "Ears", "tip": "Add ear rectangles on both sides of the head with small circles." },
+      { "stepNumber": 7, "imageUrl": "/steps/robot/step-07.svg", "focus": "Details", "tip": "Add detail lines and bolts at each corner. Your robot is alive!" }
     ]
   },
   {
@@ -83,19 +83,34 @@
     "title": "Jumping Fish",
     "category": "Animal",
     "difficulty": "Advanced",
-    "stepCount": 10,
+    "stepCount": 4,
     "thumbnailUrl": "/thumbs/fish.svg",
+    "referenceUrl": "/reference/fish.jpg",
     "steps": [
-      { "stepNumber": 1,  "imageUrl": "/steps/fish/step-01.svg", "tip": "Start with the body mass. Draw a long curved torpedo shape — wide in the middle, rounded at the head end (upper-left), narrowing to a wrist at the lower-right. The back arches upward like a bow." },
-      { "stepNumber": 2,  "imageUrl": "/steps/fish/step-02.svg", "tip": "Add the open mouth. Draw an upper jaw curving forward from the snout, then a lower jaw dropping below it — leave a wide gape between them. Add a short curve inside to show the throat." },
-      { "stepNumber": 3,  "imageUrl": "/steps/fish/step-03.svg", "tip": "Draw the forked tail (caudal fin). From the narrow tail wrist, two lobes fan outward — one spreading up-right, one curving down. A slight notch sits between them." },
-      { "stepNumber": 4,  "imageUrl": "/steps/fish/step-04.svg", "tip": "Add the dorsal fin along the back. It rises steeply from behind the head, peaks in the middle, then slopes back down toward the tail. The leading edge is the tallest." },
-      { "stepNumber": 5,  "imageUrl": "/steps/fish/step-05.svg", "tip": "Draw the two pectoral fins on the chest. One is shorter and points left; the other is larger and fans downward. Both attach at the same point just behind the gill." },
-      { "stepNumber": 6,  "imageUrl": "/steps/fish/step-06.svg", "tip": "Add the pelvic fins (two small paired fins on the lower belly) and the anal fin (longer, closer to the tail). These are narrower and more pointed than the pectoral fins." },
-      { "stepNumber": 7,  "imageUrl": "/steps/fish/step-07.svg", "tip": "Draw the eye — a large circle with a filled pupil and a small white highlight dot. Then add the gill plate: a curved arc separating the head from the body." },
-      { "stepNumber": 8,  "imageUrl": "/steps/fish/step-08.svg", "tip": "Add fin rays — fine lines radiating from the base to the outer edge of every fin. In the tail they fan from the centre notch. In the pectorals they radiate like a hand spreading its fingers." },
-      { "stepNumber": 9,  "imageUrl": "/steps/fish/step-09.svg", "tip": "Stipple the scale texture. Scatter small dots across the upper body — dense near the spine, thinning toward the belly. Then draw the lateral line: a single curved stroke running from the gill to the tail." },
-      { "stepNumber": 10, "imageUrl": "/steps/fish/step-10.svg", "tip": "Add the final details: a small nostril circle near the snout tip, two curved splash strokes below the tail, and two or three small open circles for air bubbles. Your jumping fish is complete." }
+      {
+        "stepNumber": 1,
+        "imageUrl": "/steps/fish/step-01.svg",
+        "focus": "Just the shape",
+        "tip": "Block in the overall body silhouette — a long arc that peaks at the back and narrows to the tail wrist. Add the open jaw: upper lip projecting forward, lower jaw dropping below, and the throat gap between them."
+      },
+      {
+        "stepNumber": 2,
+        "imageUrl": "/steps/fish/step-02.svg",
+        "focus": "Adding the fins",
+        "tip": "Place all six fins. The dorsal fin rises steeply from the back and slopes toward the tail. The forked caudal fan out from the tail wrist. Two pectoral fins fan from the chest; smaller pelvic and anal fins run along the lower belly."
+      },
+      {
+        "stepNumber": 3,
+        "imageUrl": "/steps/fish/step-03.svg",
+        "focus": "Shading",
+        "tip": "Use parallel hatching strokes to show the light source. Strokes are densest along the dark spine and fade toward the pale belly. Add shading lines inside each fin following its direction — this gives the fish volume."
+      },
+      {
+        "stepNumber": 4,
+        "imageUrl": "/steps/fish/step-04.svg",
+        "focus": "Adding the details",
+        "tip": "Draw the eye (large circle, filled pupil, white highlight), gill plate arc, and nostril. Add fin rays radiating to each fin edge, scatter scale dots across the upper body, and draw the lateral line from gill to tail. Finish with splash curves and bubbles."
+      }
     ]
   }
 ]

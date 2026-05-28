@@ -1,9 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" width="540" height="560">
-  <rect width="540" height="560" fill="white"/>
-  <path d="M 148,96 C 195,65 285,62 378,108 C 422,132 455,182 462,262 C 468,322 455,390 428,432 C 416,452 398,458 380,448 C 355,432 332,400 305,362 C 268,312 230,268 188,232 C 158,206 128,188 110,165 C 98,148 98,125 112,110 C 120,102 134,98 148,96 Z" fill="none" stroke="#000" stroke-width="3"/>
-  <path d="M 112,110 C 102,102 85,100 76,112 C 68,122 70,138 82,146 C 94,154 114,150 124,140 C 120,130 116,118 112,110" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 110,165 C 98,165 84,168 76,180 C 68,194 74,208 88,214 C 102,220 118,212 126,200 C 118,185 112,175 110,165" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 83,144 C 80,162 80,176 84,183" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/>
-  <!-- Forked tail fin (caudal) -->
-  <path d="M 428,432 C 448,414 472,400 492,408 C 478,426 462,442 455,458 C 438,458 405,456 380,448 C 390,472 398,502 390,528 C 376,534 360,524 348,506 C 362,482 372,460 370,450 C 394,452 415,446 428,432 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 580" width="520" height="580">
+  <rect width="520" height="580" fill="white"/>
+
+  <!-- ── STEP 3: Shading ────────────────────────────────────────────────────
+       Add hatching lines to show light and shadow.
+       The back (spine side) is darkest — dense parallel strokes.
+       Mid-body fades with lighter, wider strokes.
+       Fins get parallel shading lines following their direction.
+  ──────────────────────────────────────────────────────────────────────── -->
+
+  <!-- Body -->
+  <path d="M 118,62 C 168,40 248,36 330,60 C 395,82 442,134 460,204 C 476,268 474,362 450,418 L 418,450 C 392,460 370,454 348,438 C 312,416 275,382 244,347 C 214,314 185,278 156,250 C 132,227 114,210 100,192 C 86,175 76,168 70,170 C 60,162 57,146 62,133 C 67,120 66,116 68,112 Z" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 68,112 C 55,104 40,104 31,117 C 23,129 25,146 38,155 C 50,164 68,162 79,150 C 76,138 73,125 68,112" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 70,170 C 56,170 42,175 32,189 C 24,203 27,220 41,228 C 55,236 72,229 81,215 C 79,200 75,185 70,170" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 38,154 C 34,164 34,178 40,188" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 190,66 C 205,42 226,20 254,12 C 296,0 340,15 370,48 C 386,66 398,84 404,98 C 360,92 278,84 190,66 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 450,418 C 468,400 492,386 510,392 C 496,412 480,430 474,446 C 458,452 434,454 418,450 C 424,476 432,508 424,535 C 408,544 390,533 376,516 C 390,494 400,470 399,454 C 412,452 436,444 450,418 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 206,272 C 196,290 178,308 160,320 C 146,330 132,330 126,318 C 120,306 130,292 146,282 C 164,270 186,265 206,272 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 214,290 C 206,316 190,344 168,370 C 148,392 126,402 113,390 C 102,376 110,350 130,334 C 150,318 178,302 214,290 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 260,364 C 250,386 236,408 218,418 C 205,428 191,428 185,416 C 179,403 189,387 206,375 C 222,364 244,358 260,364 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 372,440 C 359,463 342,484 323,494 C 309,502 294,500 290,485 C 286,470 298,454 316,445 C 334,436 356,433 372,440 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- ── Dark band hatching along the back (spine/dorsal side) ── -->
+  <!-- These curved strokes run parallel to the spine — dense near the back, getting lighter as they move toward the belly -->
+  <path d="M 200,76 C 265,64 345,76 402,112" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 205,88 C 270,76 350,90 408,126" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 210,102 C 274,90 354,105 412,142" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 215,118 C 278,106 356,122 415,160 C 430,172 440,190 444,210" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 220,135 C 282,123 358,140 416,180 C 432,194 442,214 445,238" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 224,154 C 285,142 360,162 416,204 C 432,220 440,242 440,268" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 226,174 C 286,164 360,185 415,230 C 429,248 436,272 434,298" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 227,196 C 286,188 358,212 412,260 C 424,280 430,306 426,334" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 228,220 C 284,214 355,240 406,292 C 417,315 420,344 414,374" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ── Head / cheek crosshatching ── -->
+  <path d="M 100,130 C 114,138 126,150 132,166" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 94,146 C 108,154 119,168 122,185" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 90,163 C 102,170 112,184 113,200" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- cross-direction on cheek -->
+  <path d="M 82,136 C 100,148 116,162 124,180" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 78,155 C 95,166 110,180 116,198" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ── Dorsal fin shading (parallel lines) ── -->
+  <path d="M 210,66 C 228,42 250,26 268,18" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 228,68 C 248,46 272,30 296,22" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 250,70 C 270,54 298,40 328,36" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 276,74 C 296,60 325,50 355,48" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 305,80 C 324,68 352,60 378,60" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ── Pectoral fin shading (both fins, fanning lines) ── -->
+  <path d="M 205,275 C 182,294 162,314 148,328" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 207,282 C 184,304 165,328 152,346" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 210,290 C 188,316 170,344 158,368" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 212,300 C 192,328 175,358 165,382" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 212,310 C 196,340 180,372 170,392" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ── Tail fin shading ── -->
+  <path d="M 454,422 C 474,406 496,394 508,396" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 454,430 C 472,416 493,405 506,408" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 422,452 C 428,476 432,502 426,526" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 414,454 C 420,478 422,506 415,530" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- ── Pelvic / anal fin shading ── -->
+  <path d="M 256,367 C 244,388 230,408 218,420" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 246,367 C 234,389 220,410 208,422" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 368,443 C 355,464 340,484 324,494" fill="none" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 358,443 C 346,464 332,482 316,493" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
 </svg>

@@ -1,5 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" width="540" height="560">
-  <rect width="540" height="560" fill="white"/>
-  <!-- Step 1: Main body silhouette only -->
-  <path d="M 148,96 C 195,65 285,62 378,108 C 422,132 455,182 462,262 C 468,322 455,390 428,432 C 416,452 398,458 380,448 C 355,432 332,400 305,362 C 268,312 230,268 188,232 C 158,206 128,188 110,165 C 98,148 98,125 112,110 C 120,102 134,98 148,96 Z" fill="none" stroke="#000" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 580" width="520" height="580">
+  <rect width="520" height="580" fill="white"/>
+
+  <!-- ── STEP 1: Just the shape ────────────────────────────────────────────
+       Draw the overall body silhouette including the head and open jaw.
+       No fins yet — just the big curved form.
+  ──────────────────────────────────────────────────────────────────────── -->
+
+  <!-- Main body (back, belly, close at tail wrist) -->
+  <path d="
+    M 118,62
+    C 168,40 248,36 330,60
+    C 395,82 442,134 460,204
+    C 476,268 474,362 450,418
+    L 418,450
+    C 392,460 370,454 348,438
+    C 312,416 275,382 244,347
+    C 214,314 185,278 156,250
+    C 132,227 114,210 100,192
+    C 86,175 76,168 70,170
+    C 60,162 57,146 62,133
+    C 67,120 66,116 68,112
+    Z"
+    fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Upper jaw projecting forward -->
+  <path d="
+    M 68,112
+    C 55,104 40,104 31,117
+    C 23,129 25,146 38,155
+    C 50,164 68,162 79,150
+    C 76,138 73,125 68,112"
+    fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Lower jaw dropping down -->
+  <path d="
+    M 70,170
+    C 56,170 42,175 32,189
+    C 24,203 27,220 41,228
+    C 55,236 72,229 81,215
+    C 79,200 75,185 70,170"
+    fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Inner mouth gape -->
+  <path d="M 38,154 C 34,164 34,178 40,188"
+    fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/>
 </svg>
