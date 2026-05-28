@@ -1,0 +1,81 @@
+[
+  {
+    "id": "cat",
+    "title": "Simple Cat",
+    "category": "Animal",
+    "difficulty": "Beginner",
+    "stepCount": 6,
+    "thumbnailUrl": "/thumbs/cat.svg",
+    "steps": [
+      { "stepNumber": 1, "imageUrl": "/steps/cat/step-01.svg", "tip": "Start with a large oval for the head." },
+      { "stepNumber": 2, "imageUrl": "/steps/cat/step-02.svg", "tip": "Add two triangle ears at the top." },
+      { "stepNumber": 3, "imageUrl": "/steps/cat/step-03.svg", "tip": "Draw two circles for the eyes and a small triangle nose." },
+      { "stepNumber": 4, "imageUrl": "/steps/cat/step-04.svg", "tip": "Add whiskers — three lines each side from the nose." },
+      { "stepNumber": 5, "imageUrl": "/steps/cat/step-05.svg", "tip": "Draw an oval body below the head." },
+      { "stepNumber": 6, "imageUrl": "/steps/cat/step-06.svg", "tip": "Add a curved tail and four small legs. Done!" }
+    ]
+  },
+  {
+    "id": "rocket",
+    "title": "Rocket",
+    "category": "Object",
+    "difficulty": "Beginner",
+    "stepCount": 5,
+    "thumbnailUrl": "/thumbs/rocket.svg",
+    "steps": [
+      { "stepNumber": 1, "imageUrl": "/steps/rocket/step-01.svg", "tip": "Draw a tall rectangle for the body." },
+      { "stepNumber": 2, "imageUrl": "/steps/rocket/step-02.svg", "tip": "Add a triangle on top for the nose cone." },
+      { "stepNumber": 3, "imageUrl": "/steps/rocket/step-03.svg", "tip": "Draw a circle window in the middle of the body." },
+      { "stepNumber": 4, "imageUrl": "/steps/rocket/step-04.svg", "tip": "Add two fin triangles at the base, one each side." },
+      { "stepNumber": 5, "imageUrl": "/steps/rocket/step-05.svg", "tip": "Draw flame shapes coming out of the bottom. Blast off!" }
+    ]
+  },
+  {
+    "id": "tree",
+    "title": "Oak Tree",
+    "category": "Nature",
+    "difficulty": "Beginner",
+    "stepCount": 5,
+    "thumbnailUrl": "/thumbs/tree.svg",
+    "steps": [
+      { "stepNumber": 1, "imageUrl": "/steps/tree/step-01.svg", "tip": "Draw a straight vertical rectangle for the trunk." },
+      { "stepNumber": 2, "imageUrl": "/steps/tree/step-02.svg", "tip": "Add a large rough circle on top for the canopy." },
+      { "stepNumber": 3, "imageUrl": "/steps/tree/step-03.svg", "tip": "Add two branches poking out from the trunk." },
+      { "stepNumber": 4, "imageUrl": "/steps/tree/step-04.svg", "tip": "Add texture to the canopy with bumpy cloud-like edges." },
+      { "stepNumber": 5, "imageUrl": "/steps/tree/step-05.svg", "tip": "Add a ground line and some grass tufts at the base." }
+    ]
+  },
+  {
+    "id": "house",
+    "title": "Simple House",
+    "category": "Object",
+    "difficulty": "Beginner",
+    "stepCount": 6,
+    "thumbnailUrl": "/thumbs/house.svg",
+    "steps": [
+      { "stepNumber": 1, "imageUrl": "/steps/house/step-01.svg", "tip": "Draw a large square for the main walls." },
+      { "stepNumber": 2, "imageUrl": "/steps/house/step-02.svg", "tip": "Add a triangle roof on top of the square." },
+      { "stepNumber": 3, "imageUrl": "/steps/house/step-03.svg", "tip": "Draw a small rectangle door in the centre base." },
+      { "stepNumber": 4, "imageUrl": "/steps/house/step-04.svg", "tip": "Add two square windows, one on each side of the door." },
+      { "stepNumber": 5, "imageUrl": "/steps/house/step-05.svg", "tip": "Add a chimney rectangle on the roof." },
+      { "stepNumber": 6, "imageUrl": "/steps/house/step-06.svg", "tip": "Add a path leading from the door and a ground line." }
+    ]
+  },
+  {
+    "id": "robot",
+    "title": "Robot Face",
+    "category": "Character",
+    "difficulty": "Intermediate",
+    "stepCount": 7,
+    "thumbnailUrl": "/thumbs/robot.svg",
+    "steps": [
+      { "stepNumber": 1, "imageUrl": "/steps/robot/step-01.svg", "tip": "Draw a large square for the robot head." },
+      { "stepNumber": 2, "imageUrl": "/steps/robot/step-02.svg", "tip": "Add a small rectangle on top as an antenna base, with a circle on top." },
+      { "stepNumber": 3, "imageUrl": "/steps/robot/step-03.svg", "tip": "Draw two large square eyes with smaller squares inside." },
+      { "stepNumber": 4, "imageUrl": "/steps/robot/step-04.svg", "tip": "Add a wide rectangle mouth with small squares inside for teeth." },
+      { "stepNumber": 5, "imageUrl": "/steps/robot/step-05.svg", "tip": "Add a small circle on each cheek — the blush sensors." },
+      { "stepNumber": 6, "imageUrl": "/steps/robot/step-06.svg", "tip": "Add ear rectangles on both sides of the head with small circles." },
+      { "stepNumber": 7, "imageUrl": "/steps/robot/step-07.svg", "tip": "Add detail lines and bolts at each corner. Your robot is alive!" }
+    ]
+  }
+]

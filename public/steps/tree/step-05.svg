@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <rect x="178" y="260" width="44" height="110" fill="none" stroke="#000" stroke-width="2.5"/>
+  <path d="M200,80 Q225,72 248,85 Q268,75 285,95 Q300,88 308,110 Q322,120 318,145 Q330,160 320,178 Q325,198 308,210 Q305,228 285,232 Q275,248 255,245 Q240,262 220,255 Q210,268 200,260 Q190,268 180,255 Q160,262 145,245 Q125,248 115,232 Q95,228 92,210 Q75,198 80,178 Q70,160 82,145 Q78,120 92,110 Q100,88 115,95 Q132,75 152,85 Q175,72 200,80 Z" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="178" y1="280" x2="138" y2="255" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="222" y1="280" x2="262" y2="255" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="60" y1="370" x2="340" y2="370" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="100" y1="370" x2="90" y2="358" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="108" y1="370" x2="108" y2="355" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="116" y1="370" x2="122" y2="357" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="280" y1="370" x2="270" y2="358" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="288" y1="370" x2="288" y2="355" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="296" y1="370" x2="302" y2="357" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+</svg>
