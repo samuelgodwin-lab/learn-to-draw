@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" width="540" height="560">
+  <rect width="540" height="560" fill="white"/>
+  <!-- Step 1: Main body silhouette only -->
+  <path d="M 148,96 C 195,65 285,62 378,108 C 422,132 455,182 462,262 C 468,322 455,390 428,432 C 416,452 398,458 380,448 C 355,432 332,400 305,362 C 268,312 230,268 188,232 C 158,206 128,188 110,165 C 98,148 98,125 112,110 C 120,102 134,98 148,96 Z" fill="none" stroke="#000" stroke-width="3"/>
+</svg>

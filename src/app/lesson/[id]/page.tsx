@@ -5,7 +5,6 @@ import { use, useState } from 'react';
 import Link from 'next/link';
 import NavBar from '@/components/NavBar';
 import StepViewer from '@/components/StepViewer';
-import LessonCanvas from '@/components/LessonCanvas';
 import lessonsData from '@/data/lessons.json';
 import { Lesson } from '@/types/lesson';
 
@@ -84,10 +83,7 @@ export default function LessonPage({ params }: Props) {
           </p>
           <div style={{ display: 'flex', gap: 'var(--s4)' }}>
             <button
-              onClick={() => {
-                setCurrentStep(0);
-                setCompleted(false);
-              }}
+              onClick={() => { setCurrentStep(0); setCompleted(false); }}
               style={{
                 fontFamily: 'var(--font-m)',
                 fontSize: '12px',
@@ -127,7 +123,7 @@ export default function LessonPage({ params }: Props) {
         paddingLeft: 'var(--w-padding)',
         paddingRight: 'var(--w-padding)',
         paddingBottom: 'var(--s16)',
-        maxWidth: 'var(--w-max)',
+        maxWidth: '760px',
         margin: '0 auto',
       }}>
         <div style={{ marginBottom: 'var(--s6)' }}>
@@ -140,31 +136,43 @@ export default function LessonPage({ params }: Props) {
           }}>
             ← All lessons
           </Link>
-          <h1 style={{
-            fontFamily: 'var(--font-d)',
-            fontWeight: 800,
-            fontSize: 'clamp(24px, 3vw, 40px)',
-            letterSpacing: '-0.03em',
-            marginTop: 'var(--s3)',
+          <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--s4)', marginTop: 'var(--s3)' }}>
+            <h1 style={{
+              fontFamily: 'var(--font-d)',
+              fontWeight: 800,
+              fontSize: 'clamp(24px, 3vw, 40px)',
+              letterSpacing: '-0.03em',
+            }}>
+              {lesson.title}
+            </h1>
+            <span style={{
+              fontFamily: 'var(--font-m)',
+              fontSize: '10px',
+              color: 'var(--accent)',
+              border: '1px solid var(--accent-muted)',
+              padding: '2px 8px',
+              letterSpacing: '0.08em',
+            }}>
+              {lesson.difficulty}
+            </span>
+          </div>
+          <p style={{
+            fontFamily: 'var(--font-m)',
+            fontSize: '11px',
+            color: 'var(--text-3)',
+            marginTop: 'var(--s2)',
+            letterSpacing: '0.05em',
           }}>
-            {lesson.title}
-          </h1>
+            Follow each step on paper with a pen or pencil.
+          </p>
         </div>
 
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-          gap: 'var(--s8)',
-          alignItems: 'start',
-        }}>
-          <StepViewer
-            lesson={lesson}
-            currentStep={currentStep}
-            onPrev={handlePrev}
-            onNext={handleNext}
-          />
-          <LessonCanvas />
-        </div>
+        <StepViewer
+          lesson={lesson}
+          currentStep={currentStep}
+          onPrev={handlePrev}
+          onNext={handleNext}
+        />
       </main>
     </>
   );

@@ -77,5 +77,25 @@
       { "stepNumber": 6, "imageUrl": "/steps/robot/step-06.svg", "tip": "Add ear rectangles on both sides of the head with small circles." },
       { "stepNumber": 7, "imageUrl": "/steps/robot/step-07.svg", "tip": "Add detail lines and bolts at each corner. Your robot is alive!" }
     ]
+  },
+  {
+    "id": "fish",
+    "title": "Jumping Fish",
+    "category": "Animal",
+    "difficulty": "Advanced",
+    "stepCount": 10,
+    "thumbnailUrl": "/thumbs/fish.svg",
+    "steps": [
+      { "stepNumber": 1,  "imageUrl": "/steps/fish/step-01.svg", "tip": "Start with the body mass. Draw a long curved torpedo shape — wide in the middle, rounded at the head end (upper-left), narrowing to a wrist at the lower-right. The back arches upward like a bow." },
+      { "stepNumber": 2,  "imageUrl": "/steps/fish/step-02.svg", "tip": "Add the open mouth. Draw an upper jaw curving forward from the snout, then a lower jaw dropping below it — leave a wide gape between them. Add a short curve inside to show the throat." },
+      { "stepNumber": 3,  "imageUrl": "/steps/fish/step-03.svg", "tip": "Draw the forked tail (caudal fin). From the narrow tail wrist, two lobes fan outward — one spreading up-right, one curving down. A slight notch sits between them." },
+      { "stepNumber": 4,  "imageUrl": "/steps/fish/step-04.svg", "tip": "Add the dorsal fin along the back. It rises steeply from behind the head, peaks in the middle, then slopes back down toward the tail. The leading edge is the tallest." },
+      { "stepNumber": 5,  "imageUrl": "/steps/fish/step-05.svg", "tip": "Draw the two pectoral fins on the chest. One is shorter and points left; the other is larger and fans downward. Both attach at the same point just behind the gill." },
+      { "stepNumber": 6,  "imageUrl": "/steps/fish/step-06.svg", "tip": "Add the pelvic fins (two small paired fins on the lower belly) and the anal fin (longer, closer to the tail). These are narrower and more pointed than the pectoral fins." },
+      { "stepNumber": 7,  "imageUrl": "/steps/fish/step-07.svg", "tip": "Draw the eye — a large circle with a filled pupil and a small white highlight dot. Then add the gill plate: a curved arc separating the head from the body." },
+      { "stepNumber": 8,  "imageUrl": "/steps/fish/step-08.svg", "tip": "Add fin rays — fine lines radiating from the base to the outer edge of every fin. In the tail they fan from the centre notch. In the pectorals they radiate like a hand spreading its fingers." },
+      { "stepNumber": 9,  "imageUrl": "/steps/fish/step-09.svg", "tip": "Stipple the scale texture. Scatter small dots across the upper body — dense near the spine, thinning toward the belly. Then draw the lateral line: a single curved stroke running from the gill to the tail." },
+      { "stepNumber": 10, "imageUrl": "/steps/fish/step-10.svg", "tip": "Add the final details: a small nostril circle near the snout tip, two curved splash strokes below the tail, and two or three small open circles for air bubbles. Your jumping fish is complete." }
+    ]
   }
 ]
