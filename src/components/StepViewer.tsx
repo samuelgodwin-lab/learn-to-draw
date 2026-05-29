@@ -14,17 +14,12 @@ export default function StepViewer({ lesson, currentStep, onPrev, onNext }: Prop
   const step = lesson.steps[currentStep];
   const isFirst = currentStep === 0;
   const isLast = currentStep === lesson.steps.length - 1;
-  const hasReference = Boolean(lesson.referenceUrl);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--s6)' }}>
 
       {/* Step counter + focus label + progress dots */}
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-      }}>
+      <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 'var(--s4)' }}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--s1)' }}>
           <span style={{
             fontFamily: 'var(--font-m)',
@@ -38,7 +33,7 @@ export default function StepViewer({ lesson, currentStep, onPrev, onNext }: Prop
           {step.focus && (
             <span style={{
               fontFamily: 'var(--font-d)',
-              fontSize: '22px',
+              fontSize: 'clamp(20px, 2.5vw, 28px)',
               fontWeight: 700,
               color: 'var(--text)',
               lineHeight: 1.1,
@@ -47,7 +42,7 @@ export default function StepViewer({ lesson, currentStep, onPrev, onNext }: Prop
             </span>
           )}
         </div>
-        <div style={{ display: 'flex', gap: 'var(--s1)', alignItems: 'center' }}>
+        <div style={{ display: 'flex', gap: 'var(--s1)', alignItems: 'center', paddingTop: '4px', flexShrink: 0 }}>
           {lesson.steps.map((_, i) => (
             <div key={i} style={{
               width: '6px',
@@ -60,72 +55,21 @@ export default function StepViewer({ lesson, currentStep, onPrev, onNext }: Prop
         </div>
       </div>
 
-      {/* Image area — side by side if reference exists, single column otherwise */}
+      {/* Step image */}
       <div style={{
-        display: 'grid',
-        gridTemplateColumns: hasReference ? '1fr 1fr' : '1fr',
-        gap: 'var(--s4)',
-        alignItems: 'start',
+        width: '100%',
+        background: 'var(--surface)',
+        border: '1px solid var(--border)',
       }}>
-        {/* Step guide SVG */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--s2)' }}>
-          <span style={{
-            fontFamily: 'var(--font-m)',
-            fontSize: '9px',
-            letterSpacing: '0.14em',
-            textTransform: 'uppercase',
-            color: 'var(--text-3)',
-          }}>
-            Draw this
-          </span>
-          <div style={{
-            position: 'relative',
-            width: '100%',
-            background: 'var(--surface)',
-            border: '1px solid var(--border)',
-          }}>
-            <Image
-              src={step.imageUrl}
-              alt={`Step ${step.stepNumber} of ${lesson.title}`}
-              width={600}
-              height={600}
-              style={{ width: '100%', height: 'auto', display: 'block' }}
-              unoptimized
-              priority={currentStep === 0}
-            />
-          </div>
-        </div>
-
-        {/* Reference photo */}
-        {hasReference && (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--s2)' }}>
-            <span style={{
-              fontFamily: 'var(--font-m)',
-              fontSize: '9px',
-              letterSpacing: '0.14em',
-              textTransform: 'uppercase',
-              color: 'var(--text-3)',
-            }}>
-              Reference
-            </span>
-            <div style={{
-              position: 'relative',
-              width: '100%',
-              background: 'var(--surface)',
-              border: '1px solid var(--border)',
-              overflow: 'hidden',
-            }}>
-              <Image
-                src={lesson.referenceUrl!}
-                alt={`Reference photo for ${lesson.title}`}
-                width={600}
-                height={600}
-                style={{ width: '100%', height: 'auto', display: 'block', objectFit: 'cover' }}
-                unoptimized
-              />
-            </div>
-          </div>
-        )}
+        <Image
+          src={step.imageUrl}
+          alt={`Step ${step.stepNumber}: ${step.focus || lesson.title}`}
+          width={600}
+          height={600}
+          style={{ width: '100%', height: 'auto', display: 'block' }}
+          unoptimized
+          priority={currentStep === 0}
+        />
       </div>
 
       {/* Tip */}

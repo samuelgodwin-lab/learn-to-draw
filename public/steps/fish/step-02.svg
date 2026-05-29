@@ -1,71 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 580" width="520" height="580">
   <rect width="520" height="580" fill="white"/>
 
-  <!-- ── STEP 2: Adding the fins ───────────────────────────────────────────
-       Add all six fins onto the body: dorsal, caudal (tail),
-       two pectoral fins, pelvic fins, and the anal fin.
-  ──────────────────────────────────────────────────────────────────────── -->
+  <defs>
+    <filter id="f-sh" x="-4%" y="-4%" width="112%" height="112%">
+      <feDropShadow dx="2" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="c-body">
+      <path d="M 118,62 C 168,40 248,36 330,60 C 395,82 442,134 460,204 C 476,268 474,362 450,418 L 418,450 C 392,460 370,454 348,438 C 312,416 275,382 244,347 C 214,314 185,278 156,250 C 132,227 114,210 100,192 C 86,175 76,168 70,170 C 60,162 57,146 62,133 C 67,120 66,116 68,112 Z"/>
+    </clipPath>
+    <clipPath id="c-jaw-u">
+      <path d="M 68,112 C 55,104 40,104 31,117 C 23,129 25,146 38,155 C 50,164 68,162 79,150 C 76,138 73,125 68,112 Z"/>
+    </clipPath>
+    <clipPath id="c-jaw-l">
+      <path d="M 70,170 C 56,170 42,175 32,189 C 24,203 27,220 41,228 C 55,236 72,229 81,215 C 79,200 75,185 70,170 Z"/>
+    </clipPath>
+  </defs>
 
-  <!-- Body -->
-  <path d="M 118,62 C 168,40 248,36 330,60 C 395,82 442,134 460,204 C 476,268 474,362 450,418 L 418,450 C 392,460 370,454 348,438 C 312,416 275,382 244,347 C 214,314 185,278 156,250 C 132,227 114,210 100,192 C 86,175 76,168 70,170 C 60,162 57,146 62,133 C 67,120 66,116 68,112 Z" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M 68,112 C 55,104 40,104 31,117 C 23,129 25,146 38,155 C 50,164 68,162 79,150 C 76,138 73,125 68,112" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M 70,170 C 56,170 42,175 32,189 C 24,203 27,220 41,228 C 55,236 72,229 81,215 C 79,200 75,185 70,170" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M 38,154 C 34,164 34,178 40,188" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body fill -->
+  <rect x="0" y="0" width="520" height="580" fill="#f0ece0" clip-path="url(#c-body)" filter="url(#f-sh)"/>
 
-  <!-- Dorsal fin (along the back, tall, curved) -->
-  <path d="
-    M 190,66
-    C 205,42 226,20 254,12
-    C 296,0 340,15 370,48
-    C 386,66 398,84 404,98
-    C 360,92 278,84 190,66 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Body outline -->
+  <path d="M 118,62 C 168,40 248,36 330,60 C 395,82 442,134 460,204 C 476,268 474,362 450,418 L 418,450 C 392,460 370,454 348,438 C 312,416 275,382 244,347 C 214,314 185,278 156,250 C 132,227 114,210 100,192 C 86,175 76,168 70,170 C 60,162 57,146 62,133 C 67,120 66,116 68,112 Z" fill="none" stroke="#111" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <!-- Caudal fin / tail (forked, upper lobe and lower lobe) -->
-  <path d="
-    M 450,418
-    C 468,400 492,386 510,392
-    C 496,412 480,430 474,446
-    C 458,452 434,454 418,450
-    C 424,476 432,508 424,535
-    C 408,544 390,533 376,516
-    C 390,494 400,470 399,454
-    C 412,452 436,444 450,418 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Jaws -->
+  <rect x="0" y="0" width="520" height="580" fill="#d9a86a" clip-path="url(#c-jaw-u)"/>
+  <path d="M 68,112 C 55,104 40,104 31,117 C 23,129 25,146 38,155 C 50,164 68,162 79,150 C 76,138 73,125 68,112" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="0" y="0" width="520" height="580" fill="#d9a86a" clip-path="url(#c-jaw-l)"/>
+  <path d="M 70,170 C 56,170 42,175 32,189 C 24,203 27,220 41,228 C 55,236 72,229 81,215 C 79,200 75,185 70,170" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 38,154 C 34,164 34,178 40,188" fill="none" stroke="#333" stroke-width="2.2" stroke-linecap="round"/>
 
-  <!-- Upper pectoral fin (compact, behind gill, points left) -->
-  <path d="
-    M 206,272
-    C 196,290 178,308 160,320
-    C 146,330 132,330 126,318
-    C 120,306 130,292 146,282
-    C 164,270 186,265 206,272 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Dorsal fin -->
+  <path d="M 190,66 C 205,42 226,20 254,12 C 296,0 340,15 370,48 C 386,66 398,84 404,98 C 360,92 278,84 190,66 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
 
-  <!-- Lower pectoral fin (larger, fans downward-left) -->
-  <path d="
-    M 214,290
-    C 206,316 190,344 168,370
-    C 148,392 126,402 113,390
-    C 102,376 110,350 130,334
-    C 150,318 178,302 214,290 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Caudal / tail fin -->
+  <path d="M 450,418 C 468,400 492,386 510,392 C 496,412 480,430 474,446 C 458,452 434,454 418,450 C 424,476 432,508 424,535 C 408,544 390,533 376,516 C 390,494 400,470 399,454 C 412,452 436,444 450,418 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
 
-  <!-- Pelvic fins (small, lower belly, paired) -->
-  <path d="
-    M 260,364
-    C 250,386 236,408 218,418
-    C 205,428 191,428 185,416
-    C 179,403 189,387 206,375
-    C 222,364 244,358 260,364 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Upper pectoral fin -->
+  <path d="M 206,272 C 196,290 178,308 160,320 C 146,330 132,330 126,318 C 120,306 130,292 146,282 C 164,270 186,265 206,272 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
 
-  <!-- Anal fin (near tail, lower edge) -->
-  <path d="
-    M 372,440
-    C 359,463 342,484 323,494
-    C 309,502 294,500 290,485
-    C 286,470 298,454 316,445
-    C 334,436 356,433 372,440 Z"
-    fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Lower pectoral fin -->
+  <path d="M 214,290 C 206,316 190,344 168,370 C 148,392 126,402 113,390 C 102,376 110,350 130,334 C 150,318 178,302 214,290 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Pelvic fin -->
+  <path d="M 260,364 C 250,386 236,408 218,418 C 205,428 191,428 185,416 C 179,403 189,387 206,375 C 222,364 244,358 260,364 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Anal fin -->
+  <path d="M 372,440 C 359,463 342,484 323,494 C 309,502 294,500 290,485 C 286,470 298,454 316,445 C 334,436 356,433 372,440 Z" fill="#eae6d6" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
 </svg>

@@ -2,6 +2,7 @@
 
 import { notFound } from 'next/navigation';
 import { use, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import NavBar from '@/components/NavBar';
 import StepViewer from '@/components/StepViewer';
@@ -115,6 +116,8 @@ export default function LessonPage({ params }: Props) {
     );
   }
 
+  const hasReference = Boolean(lesson.referenceUrl);
+
   return (
     <>
       <NavBar />
@@ -123,10 +126,12 @@ export default function LessonPage({ params }: Props) {
         paddingLeft: 'var(--w-padding)',
         paddingRight: 'var(--w-padding)',
         paddingBottom: 'var(--s16)',
-        maxWidth: '760px',
+        maxWidth: hasReference ? '1240px' : '760px',
         margin: '0 auto',
       }}>
-        <div style={{ marginBottom: 'var(--s6)' }}>
+
+        {/* Header */}
+        <div style={{ marginBottom: 'var(--s8)' }}>
           <Link href="/" style={{
             fontFamily: 'var(--font-m)',
             fontSize: '11px',
@@ -167,12 +172,67 @@ export default function LessonPage({ params }: Props) {
           </p>
         </div>
 
-        <StepViewer
-          lesson={lesson}
-          currentStep={currentStep}
-          onPrev={handlePrev}
-          onNext={handleNext}
-        />
+        {/* Body — two columns when reference exists, single column otherwise */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: hasReference ? '1fr 340px' : '1fr',
+          gap: 'var(--s12)',
+          alignItems: 'start',
+        }}>
+
+          {/* Left: step guide */}
+          <div>
+            <StepViewer
+              lesson={lesson}
+              currentStep={currentStep}
+              onPrev={handlePrev}
+              onNext={handleNext}
+            />
+          </div>
+
+          {/* Right: sticky reference photo */}
+          {hasReference && (
+            <div style={{
+              position: 'sticky',
+              top: 'calc(56px + var(--s6))',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 'var(--s2)',
+            }}>
+              <span style={{
+                fontFamily: 'var(--font-m)',
+                fontSize: '9px',
+                letterSpacing: '0.16em',
+                textTransform: 'uppercase',
+                color: 'var(--text-3)',
+              }}>
+                Reference
+              </span>
+              <div style={{
+                border: '1px solid var(--border)',
+                overflow: 'hidden',
+              }}>
+                <Image
+                  src={lesson.referenceUrl!}
+                  alt={`Reference for ${lesson.title}`}
+                  width={340}
+                  height={420}
+                  style={{ width: '100%', height: 'auto', display: 'block' }}
+                  unoptimized
+                />
+              </div>
+              <p style={{
+                fontFamily: 'var(--font-m)',
+                fontSize: '10px',
+                color: 'var(--text-3)',
+                lineHeight: 1.5,
+                letterSpacing: '0.02em',
+              }}>
+                Keep this in view as you draw each step.
+              </p>
+            </div>
+          )}
+        </div>
       </main>
     </>
   );
